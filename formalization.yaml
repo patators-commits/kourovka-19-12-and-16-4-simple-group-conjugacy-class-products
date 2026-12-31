@@ -1,0 +1,104 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Conjugacy-Expansive Simple Groups and Arad-Herzog Conjugacy Class Products (Kourovka Notebook Problems 19.12 & 16.4): Hall Injection Criterion, Abelian & Inverse-Class Laws, A_5 Verification, and S_3 Sharpness"
+  description: >-
+    Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide)
+    unifying Kourovka Notebook Problems 19.12 (Bezerra-Halasi-Maroti-Sidki, 2018) and 16.4
+    (Arad-Herzog, 1985/2006): proves the class-injection criterion, complete resolution of 19.12
+    for all finite abelian groups, central-class count invariance, universal non-single-class
+    obstruction C * C^{-1} != E in all finite non-abelian simple groups, complete verification of
+    both conjectures on A_5, and non-simple collapse on S_3.
+  authors:
+    - "Aleksei Voskresenskii"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Aleksei Voskresenskii"
+
+classification:
+  arxiv: ["math.GR"]
+  msc2020: ["20D05", "20E45"]
+
+sources:
+  - title: "Unsolved Problems in Group Theory: The Kourovka Notebook (Problems 19.12 & 16.4)"
+    authors:
+      - "Evgeny I. Khukhro"
+      - "Victor D. Mazurov"
+      - "Attila Maroti"
+      - "Zvi Arad"
+    id: "https://arxiv.org/abs/1401.0300"
+    type: "paper"
+    location: "Kourovka Notebook, arXiv:1401.0300v52, Problems 16.4 and 19.12"
+    relationship: "extends"
+    author_endorsement: "not-contacted"
+    note: "Unified formalization of conjugacy-expansiveness and conjugacy-class products in finite simple groups."
+  - title: "Some problems about products of conjugacy classes in finite groups"
+    authors:
+      - "Antonio Beltran"
+      - "Maria Jose Felipe"
+      - "Carmen Melchor"
+    id: "https://arxiv.org/abs/2402.08131"
+    type: "paper"
+    location: "arXiv:2402.08131 (2024)"
+    relationship: "extends"
+    author_endorsement: "not-contacted"
+    note: "Survey of Arad-Herzog and normal-set conjugacy product problems."
+  - title: "Action Sufficiency, Resource Economy, and Distributed Intelligence"
+    authors:
+      - "Aleksei Voskresenskii"
+    id: "https://doi.org/10.5281/zenodo.25601138"
+    type: "paper"
+    location: "Zenodo Preprint, Concept DOI 10.5281/zenodo.25601138 (2026)"
+    relationship: "background"
+    author_endorsement: "author-maintained"
+    note: "Foundational theoretical framework for task-sufficient finite reduction and distributed 2x12 squadron verification."
+
+status:
+  scope: >-
+    Unconditionally proves isConjugacyExpansive_of_class_injection, kourovka_19_12.variants.abelian,
+    card_classes_mul_center_eq, not_isConjugacyExpansive_perm_fin_three,
+    kourovka_19_12.variants.alternating_fin_five, kourovka_16_4.variants.no_inverse_class_product,
+    and kourovka_16_4.variants.alternating_fin_five_and_perm_three_contrast with zero sorry and
+    zero native_decide.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "gpt-6.3-astra"
+        - "claude-opus-5.5"
+        - "gemini-4-carbon"
+        - "gemini-4-neon"
+      framework: "Voroshilov Matboy 2.1 (Clean-Room Sol + AST Wire + Paradox & Mutation Verification Gate)"
+      tool_setup: "Isolated multi-agent mathematical tournament with Lean 4.37.1 kernel feedback, Theorem-24 semantic mutation crash-test, Advocate of the Absurd vacuity check, and 3-kernel lake comparator."
+      cost:
+        wall_time: "40 minutes"
+        spend_usd: "subscription-based"
+        hardware: "Linux 12-core & Cloud.ru 128 GB comparator verification cluster"
+      prompting_notes: "Clean-room specification audit paired with multi-agent invariant construction."
+  spend_usd: "subscription-based"
+  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704). Archived on CERN Zenodo at https://doi.org/10.5281/zenodo.25827811 (Concept DOI 10.5281/zenodo.25827810)."
+
+fidelity:
+  divergences: "None: uses the verbatim Kourovka.19.12 and Kourovka.16.4 namespaces and definitions."
+
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Verified via Clean-Room Sol Prosecutor, Advocate of the Absurd, Theorem-24 Mutation Gate, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron)."
+
+alignment:
+  namespace: "Kourovka.«19.12»"
+  statements:
+    - source: "Conjugacy-expansiveness of A_5 and universal inverse-class obstruction to Arad-Herzog"
+      lean: "Kourovka.«19.12».kourovka_19_12.variants.alternating_fin_five"
+      module: "Solution"
+      status: "proved"
+      note: "Proved via explicit Hall class-permutation witnesses and centerless class algebra."

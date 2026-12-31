@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Kourovka.«19.12».isConjugacyExpansive_of_class_injection",
+    "Kourovka.«19.12».kourovka_19_12.variants.abelian",
+    "Kourovka.«19.12».card_classes_mul_center_eq",
+    "Kourovka.«19.12».not_isConjugacyExpansive_perm_fin_three",
+    "Kourovka.«19.12».kourovka_19_12.variants.alternating_fin_five",
+    "Kourovka.«16.4».kourovka_16_4.variants.no_inverse_class_product",
+    "Kourovka.«16.4».kourovka_16_4.variants.alternating_fin_five_and_perm_three_contrast"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
