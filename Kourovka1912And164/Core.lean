@@ -18,7 +18,7 @@ public import Lean.Elab.Tactic.Omega
 
 @[expose] public section
 
-namespace Kourovka.«19.12»
+namespace Kourovka.P19_12
 
 open Pointwise
 
@@ -466,12 +466,12 @@ theorem kourovka_19_12.variants.alternating_fin_five :
   rw [e.symm_apply_apply]
   exact (ht i j).1
 
-end Kourovka.«19.12»
+end Kourovka.P19_12
 
-namespace Kourovka.«16.4»
+namespace Kourovka.P16_4
 
 open Pointwise
-open Kourovka.«19.12»
+open Kourovka.P19_12
 
 theorem kourovka_16_4.variants.no_inverse_class_product
     (G : Type) [Group G] [Finite G] (hS : IsSimpleGroup G)
@@ -524,4 +524,4 @@ theorem kourovka_16_4.variants.alternating_fin_five_and_perm_three_contrast :
   rw [hm] at hsub hsub'
   exact hk (e.injective ((classSubEq hsub).trans (classSubEq hsub').symm))
 
-end Kourovka.«16.4»
+end Kourovka.P16_4

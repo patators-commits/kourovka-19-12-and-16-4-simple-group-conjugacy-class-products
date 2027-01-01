@@ -18,7 +18,7 @@ public import Lean.Elab.Tactic.Omega
 
 @[expose] public section
 
-namespace Kourovka.«19.12»
+namespace Kourovka.P19_12
 
 open Pointwise
 
@@ -71,9 +71,9 @@ theorem kourovka_19_12.variants.alternating_fin_five :
     IsConjugacyExpansive (alternatingGroup (Fin 5)) := by
   sorry
 
-end Kourovka.«19.12»
+end Kourovka.P19_12
 
-namespace Kourovka.«16.4»
+namespace Kourovka.P16_4
 
 open Pointwise
 
@@ -100,4 +100,4 @@ theorem kourovka_16_4.variants.alternating_fin_five_and_perm_three_contrast :
         C ≠ ConjClasses.mk 1 ∧ D ≠ ConjClasses.mk 1 ∧ C.carrier * D.carrier = D.carrier) := by
   sorry
 
-end Kourovka.«16.4»
+end Kourovka.P16_4
